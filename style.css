@@ -1,0 +1,48 @@
+body {
+    background-color: #ba4949; /* Màu đỏ đặc trưng của Pomodoro */
+    transition: background-color 0.5s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Arial', sans-serif;
+    color: white;
+}
+
+.pomodoro-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 350px;
+}
+
+.timer-display {
+    font-size: 6rem;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.status-badge {
+    background: rgba(0,0,0,0.2);
+    padding: 5px 15px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+button {
+    padding: 10px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+#start-btn { background: white; color: #ba4949; }
+#reset-btn { background: transparent; color: white; margin-left: 10px; }
+
+/* Các màu nền khác nhau cho từng chế độ */
+body.short-break { background-color: #38858a; }
+body.long-break { background-color: #397097; }

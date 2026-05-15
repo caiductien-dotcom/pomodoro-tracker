@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="pomodoro-card">
+    <div class="status-badge" id="status">Focus Time</div>
+    
+    <div class="timer-display" id="timer">25:00</div>
+    
+    <div class="controls">
+        <button id="start-btn">Start</button>
+        <button id="reset-btn">Reset</button>
+    </div>
+
+    <div class="session-info">
+        Sessions completed: <span id="session-count">0</span>
+    </div>
+</div>
+<audio id="alarm-sound" src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg"></audio>
+</body>
+<script src="script.js"></script>
+</html>
